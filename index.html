@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="My First Website - a simple, fast and mobile friendly website.">
+  <title>My First Website</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="header" id="top">
+    <nav class="nav container" aria-label="Main menu">
+      <a href="#top" class="logo">My First Website</a>
+      <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="menu">&#9776;</button>
+      <ul class="menu" id="menu">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-inner">
+        <h1>Welcome to My First Website</h1>
+        <p>A simple, fast website that works well on every phone. Built step by step, from my own Android.</p>
+        <a href="#contact" class="btn">Contact Us</a>
+        <a href="#services" class="btn btn-light">Our Services</a>
+      </div>
+    </section>
+
+    <section class="section container reveal" id="about">
+      <h2>About Us</h2>
+      <p>We are a small team that believes every business and every person deserves a clean, honest website. We keep things simple, answer quickly and explain everything in plain words.</p>
+      <div class="stats">
+        <div><strong data-count="120">0</strong><span>Happy customers</span></div>
+        <div><strong data-count="5">0</strong><span>Years of work</span></div>
+        <div><strong data-count="24">0</strong><span>Hour reply time</span></div>
+      </div>
+    </section>
+
+    <section class="section alt reveal" id="services">
+      <div class="container">
+        <h2>Our Services</h2>
+        <div class="cards">
+          <article class="card">
+            <h3>Website Design</h3>
+            <p>Clean pages that look good on mobile, tablet and computer.</p>
+          </article>
+          <article class="card">
+            <h3>Online Store</h3>
+            <p>Show your products and let customers order on WhatsApp.</p>
+          </article>
+          <article class="card">
+            <h3>Support</h3>
+            <p>Updates, fixes and friendly help whenever you need it.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container reveal" id="contact">
+      <h2>Contact</h2>
+      <form class="form" id="contactForm" novalidate>
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" autocomplete="name" required>
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" autocomplete="email" required>
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="4" required></textarea>
+
+        <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+        <button type="submit" class="btn">Send message</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; <span id="year">2026</span> My First Website. All rights reserved.</p>
+  </footer>
+
+  <button class="to-top" id="toTop" aria-label="Back to top">&uarr;</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
