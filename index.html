@@ -64,7 +64,14 @@
 
     <section class="section container reveal" id="contact">
       <h2>Contact</h2>
-      <form class="form" id="contactForm" novalidate>
+      <form class="form" id="contactForm" name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field" novalidate>>
+<input type="hidden" name="form-name" value="contact">
+
+<p hidden>
+  <label>Don't fill this out:
+    <input name="bot-field">
+  </label>
+</p>
         <label for="name">Name</label>
         <input type="text" id="name" name="name" autocomplete="name" required>
 
